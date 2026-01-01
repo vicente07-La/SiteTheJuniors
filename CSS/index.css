@@ -1,0 +1,52 @@
+body {
+  background: white;
+}
+.navbar {
+  height: 60px;
+  padding: 8px 0 0 12px;
+  font-size: 22px;
+  background-color: black;
+  border-bottom: solid gold 5px;
+}
+
+a {
+  margin: 10px;
+  color: black !important;
+  border-bottom: solid gold 2px;
+  border-radius: 5px;
+  color: gold !important;
+}
+a:hover,
+a:focus {
+  padding-top: 15px !important;
+  border-radius: 50px;
+}
+
+#Title {
+  color: gold !important;
+  background-color: black !important;
+  border: none !important;
+}
+input {
+  border-radius: 5px;
+  background-color: gray;
+}
+input:focus {
+  border: 2px solid gold;
+}
+
+.cards {
+  background: #f0e548;
+  background: radial-gradient(
+    circle,
+    rgba(240, 229, 72, 1) 0%,
+    rgba(231, 212, 161, 1) 50%,
+    rgba(148, 151, 233, 1) 100%
+  );
+  margin: 50px;
+   padding: 40px;
+}
+.card{
+    margin: 50px;
+    
+}
